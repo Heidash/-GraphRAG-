@@ -1,0 +1,99 @@
+/* MD5: 7dbf0db0c17d7bd7cbf28777553686fd */
+/*
+ * 版权所有 © 2025 羊羊小栈 (GJQ)
+ 识别码: KGZ-5F84D8
+ *
+ * 作者：羊羊小栈
+ * 时间：2025-08-22 16:25:12
+ *
+ * 本系统为原创作品，禁止二次销售！禁止将系统对应的视频、文档进行二次发布！
+ * 违者需立即停止侵权行为，并按照【羊羊小栈系统版权声明及保护条款】中规定数额进行赔偿，并承担相应法律责任。
+ */
+
+/* ========== 医疗问诊系统 - 全局CSS变量 ========== */
+
+:root {
+  /* ===== 主色调 - 医疗蓝 ===== */
+  --primary-color: #1890ff;        /* 主蓝色 - 专业、可信 */
+  --primary-light: #40a9ff;        /* 浅蓝 - 活力 */
+  --primary-dark: #096dd9;         /* 深蓝 - 稳定 */
+  --primary-bg: #e6f7ff;           /* 蓝色背景 */
+  --primary-border: #91d5ff;       /* 蓝色边框 */
+
+  /* ===== 辅助色调 ===== */
+  --secondary-color: #52c41a;      /* 健康绿 - 代表健康、安全 */
+  --secondary-light: #95de64;      /* 浅绿 */
+  --secondary-bg: #f6ffed;         /* 绿色背景 */
+
+  --accent-color: #13c2c2;         /* 清新青 - 清洁、卫生 */
+  --accent-light: #5cdbd3;         /* 浅青 */
+  --accent-bg: #e6fffb;            /* 青色背景 */
+
+  /* ===== 渐变色 ===== */
+  --gradient-primary: linear-gradient(135deg, #1890ff 0%, #40a9ff 100%);
+  --gradient-secondary: linear-gradient(135deg, #52c41a 0%, #95de64 100%);
+  --gradient-light: linear-gradient(135deg, #40a9ff 0%, #91d5ff 100%);
+  --gradient-dark: linear-gradient(135deg, #096dd9 0%, #1890ff 100%);
+  --gradient-sidebar: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  --gradient-header: linear-gradient(90deg, #1890ff 0%, #13c2c2 100%);
+
+  /* ===== 状态色 ===== */
+  --success-color: #52c41a;        /* 成功 - 健康绿 */
+  --warning-color: #fa8c16;        /* 警告 - 橙色 */
+  --danger-color: #ff4d4f;         /* 危险 - 红色（病情严重）*/
+  --info-color: #1890ff;           /* 信息 - 蓝色 */
+
+  /* ===== 中性色 ===== */
+  --bg-color: #f5f8fa;             /* 背景 - 浅蓝灰（医疗专业感）*/
+  --bg-card: #ffffff;              /* 卡片背景 */
+  --bg-gray: #fafbfc;              /* 浅灰背景 */
+  --text-primary: #1f2937;         /* 主文本 - 深灰 */
+  --text-secondary: #6b7280;       /* 次要文本 - 中灰 */
+  --text-tertiary: #9ca3af;        /* 三级文本 - 浅灰 */
+  --border-color: #e5e7eb;         /* 边框 - 浅灰 */
+  --border-light: #f3f4f6;         /* 浅边框 */
+
+  /* ===== 阴影 ===== */
+  --shadow-sm: 0 2px 8px rgba(24, 144, 255, 0.08);
+  --shadow-md: 0 4px 16px rgba(24, 144, 255, 0.12);
+  --shadow-lg: 0 8px 32px rgba(24, 144, 255, 0.16);
+  --shadow-hover: 0 8px 32px rgba(24, 144, 255, 0.24);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
+
+  /* ===== 特定组件颜色 ===== */
+  --input-border: #d1d5db;
+  --input-focus-border: var(--primary-color);
+  --input-hover-border: var(--primary-light);
+
+  --button-hover-bg: var(--gradient-light);
+  --button-active-shadow: 0 4px 16px rgba(24, 144, 255, 0.3);
+
+  --link-color: var(--primary-color);
+  --link-hover-color: var(--primary-dark);
+
+  --chat-user-bg: var(--primary-color);
+  --chat-assistant-bg: #f5f7fa;
+  --chat-hover-bg: var(--primary-bg);
+
+  --menu-active-bg: var(--primary-bg);
+  --menu-active-color: var(--primary-color);
+  --menu-hover-bg: rgba(24, 144, 255, 0.08);
+
+  /* ===== 医疗场景专用颜色 ===== */
+  --health-excellent: #52c41a;     /* 羊 健康优秀 */
+  --health-good: #95de64;          /* 羊 健康良好 */
+  --health-warning: #faad14;       /* 小 健康警告 */
+  --health-danger: #ff4d4f;        /* 栈 健康危险 */
+  --medical-blue: #1890ff;         /* 医疗蓝 */
+  --medical-green: #52c41a;        /* 医疗绿 */
+}
+
+/* ===== SCSS 变量（兼容现有代码）===== */
+$primary-color: #1890ff;
+$primary-light: #40a9ff;
+$primary-dark: #096dd9;
+$secondary-color: #52c41a;
+$success-color: #52c41a;
+$warning-color: #fa8c16;
+$danger-color: #ff4d4f;
+$info-color: #1890ff;

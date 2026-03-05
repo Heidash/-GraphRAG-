@@ -1,0 +1,45 @@
+/* MD5: 65dafcf04bb67d50e060e1621ef30861 */
+/*
+ * 版权所有 © 2025 羊羊小栈 (GJQ)
+ 识别码: KGZ-64649A
+ *
+ * 作者：羊羊小栈
+ * 时间：2025-08-22 16:25:12
+ *
+ * 本系统为原创作品，禁止二次销售！禁止将系统对应的视频、文档进行二次发布！
+ * 违者需立即停止侵权行为，并按照【羊羊小栈系统版权声明及保护条款】中规定数额进行赔偿，并承担相应法律责任。
+ */
+
+/* 全局样式重置 */
+html, body {
+  overflow: hidden !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+#app {
+  overflow: hidden !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* 确保Element Plus组件不会产生滚动条 */
+.el-container {
+  height: 100% !important;
+  overflow: hidden !important;
+}
+
+.el-main {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+/* 移除所有可能的滚动条 */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}

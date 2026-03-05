@@ -1,0 +1,410 @@
+/*
+ * 版权所有 © 2025 羊羊小栈 (GJQ)
+ *
+ * Element Plus 主题覆盖 - 医疗疾病系统绿色主题
+ */
+
+/* ========== Element Plus 主题色变量覆盖 - 医疗问诊系统 ========== */
+:root {
+  /* 主色调 - 医疗蓝 */
+  --el-color-primary: #1890ff;
+  --el-color-primary-light-3: #40a9ff;
+  --el-color-primary-light-5: #69c0ff;
+  --el-color-primary-light-7: #91d5ff;
+  --el-color-primary-light-8: #bae7ff;
+  --el-color-primary-light-9: #e6f7ff;
+  --el-color-primary-dark-2: #096dd9;
+
+  /* 成功色 - 健康绿 */
+  --el-color-success: #52c41a;
+  --el-color-success-light-3: #73d13d;
+  --el-color-success-light-5: #95de64;
+  --el-color-success-light-7: #b7eb8f;
+  --el-color-success-light-8: #d9f7be;
+  --el-color-success-light-9: #f6ffed;
+
+  /* 警告色 */
+  --el-color-warning: #fa8c16;
+  --el-color-warning-light-3: #ffa940;
+  --el-color-warning-light-5: #ffc069;
+  --el-color-warning-light-7: #ffd591;
+  --el-color-warning-light-8: #ffe7ba;
+  --el-color-warning-light-9: #fff7e6;
+
+  /* 危险色 */
+  --el-color-danger: #ff4d4f;
+
+  /* 信息色 */
+  --el-color-info: #1890ff;
+
+  /* 禁用默认的focus轮廓颜色 */
+  --el-color-primary-light-9: rgba(24, 144, 255, 0.12);
+
+  /* 边框颜色 */
+  --el-border-color: #e5e7eb;
+  --el-border-color-light: #f3f4f6;
+  --el-border-color-lighter: #f9fafb;
+
+  /* 文本颜色 */
+  --el-text-color-primary: #1f2937;
+  --el-text-color-regular: #374151;
+  --el-text-color-secondary: #6b7280;
+  --el-text-color-placeholder: #9ca3af;
+
+  /* 背景颜色 */
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f5f8fa;
+  --el-bg-color-overlay: #ffffff;
+}
+
+/* ========== 按钮组件样式 ========== */
+
+/* 去除所有按钮的默认边框和轮廓 */
+.el-button {
+  &:focus,
+  &:focus-visible {
+    outline: none !important;
+    outline-offset: 0 !important;
+  }
+
+  &.is-plain {
+    &:hover,
+    &:focus {
+      background-color: var(--primary-bg);
+      border-color: var(--primary-color);
+      color: var(--primary-color);
+    }
+  }
+}
+
+/* Primary 按钮 - 医疗蓝主题 */
+.el-button--primary {
+  background: var(--gradient-primary);
+  border: none !important;
+  border-color: transparent !important;
+  box-shadow: var(--shadow-md);
+
+  &:hover,
+  &:focus {
+    background: var(--gradient-light);
+    border-color: transparent !important;
+    box-shadow: var(--shadow-hover);
+  }
+
+  &:active {
+    background: var(--gradient-dark);
+    border-color: transparent !important;
+    box-shadow: var(--button-active-shadow);
+  }
+
+  &:focus-visible {
+    outline: none !important;
+    border-color: transparent !important;
+  }
+}
+
+/* Success 按钮 - 保持健康绿，但优化边框 */
+.el-button--success {
+  background: var(--gradient-secondary);
+  border: none !important;
+  border-color: transparent !important;
+  box-shadow: 0 2px 8px rgba(82, 196, 26, 0.15);
+
+  &:hover,
+  &:focus {
+    background: linear-gradient(135deg, #73d13d 0%, #b7eb8f 100%);
+    border-color: transparent !important;
+    box-shadow: 0 4px 16px rgba(82, 196, 26, 0.25);
+  }
+
+  &:active {
+    background: linear-gradient(135deg, #389e0d 0%, #52c41a 100%);
+    border-color: transparent !important;
+  }
+
+  &:focus-visible {
+    outline: none !important;
+    border-color: transparent !important;
+  }
+
+  /* Plain 模式的 Success 按钮 */
+  &.is-plain {
+    background-color: var(--secondary-bg);
+    border-color: var(--secondary-color) !important;
+    color: var(--secondary-color);
+
+    &:hover,
+    &:focus {
+      background-color: var(--secondary-color);
+      border-color: var(--secondary-color) !important;
+      color: #ffffff;
+    }
+  }
+}
+
+/* Warning 按钮 */
+.el-button--warning {
+  border: none !important;
+
+  &:focus-visible {
+    outline: none !important;
+  }
+}
+
+/* Danger 按钮 */
+.el-button--danger {
+  border: none !important;
+
+  &:focus-visible {
+    outline: none !important;
+  }
+}
+
+/* Info 按钮 */
+.el-button--info {
+  border: none !important;
+
+  &:focus-visible {
+    outline: none !important;
+  }
+}
+
+/* Default 按钮 */
+.el-button--default {
+  &:focus,
+  &:focus-visible {
+    outline: none !important;
+    border-color: var(--border-color) !important;
+  }
+
+  &:hover {
+    border-color: var(--primary-color) !important;
+    color: var(--primary-color) !important;
+  }
+}
+
+/* Link 和 Text 按钮 */
+.el-button.is-link,
+.el-button.is-text {
+  border: none !important;
+
+  &:focus,
+  &:focus-visible {
+    outline: none !important;
+  }
+
+  &.el-button--primary {
+    color: var(--primary-color);
+
+    &:hover,
+    &:focus {
+      color: var(--primary-dark);
+    }
+  }
+
+  &.el-button--success {
+    color: var(--secondary-color);
+
+    &:hover,
+    &:focus {
+      color: #389e0d;
+    }
+  }
+}
+
+/* 禁用状态统一处理 */
+.el-button.is-disabled,
+.el-button.is-disabled:hover,
+.el-button.is-disabled:focus {
+  border-color: var(--border-color) !important;
+  outline: none !important;
+}
+
+/* ========== 输入框组件样式 ========== */
+.el-input__wrapper {
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: var(--input-hover-border) !important;
+  }
+
+  &.is-focus {
+    border-color: var(--input-focus-border) !important;
+    box-shadow: 0 0 0 3px rgba(24, 144, 255, 0.1) !important;
+  }
+}
+
+.el-input__inner {
+  &:focus {
+    outline: none;
+  }
+}
+
+.el-textarea__inner {
+  &:hover {
+    border-color: var(--input-hover-border);
+  }
+
+  &:focus {
+    border-color: var(--input-focus-border);
+    box-shadow: 0 0 0 3px rgba(24, 144, 255, 0.1);
+  }
+}
+
+/* ========== 菜单组件样式 ========== */
+.el-menu-item {
+  &.is-active {
+    color: var(--menu-active-color) !important;
+    background-color: var(--menu-active-bg) !important;
+  }
+
+  &:hover {
+    background-color: var(--menu-hover-bg) !important;
+  }
+}
+
+.el-sub-menu__title {
+  &:hover {
+    background-color: var(--menu-hover-bg) !important;
+  }
+}
+
+/* ========== 标签组件样式 ========== */
+.el-tag--primary {
+  --el-tag-bg-color: var(--primary-bg);
+  --el-tag-border-color: var(--primary-border);
+  --el-tag-text-color: var(--primary-color);
+}
+
+.el-tag--success {
+  --el-tag-bg-color: var(--primary-bg);
+  --el-tag-border-color: var(--primary-border);
+  --el-tag-text-color: var(--primary-color);
+}
+
+/* ========== 链接组件样式 ========== */
+.el-link--primary {
+  --el-link-text-color: var(--link-color);
+  --el-link-hover-text-color: var(--link-hover-color);
+}
+
+/* ========== 进度条组件样式 ========== */
+.el-progress__text {
+  color: var(--primary-color) !important;
+}
+
+.el-progress-bar__inner {
+  background: var(--gradient-primary) !important;
+}
+
+/* ========== 开关组件样式 ========== */
+.el-switch.is-checked .el-switch__core {
+  background-color: var(--primary-color) !important;
+}
+
+/* ========== 单选框组件样式 ========== */
+.el-radio__input.is-checked .el-radio__inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-radio__input.is-checked + .el-radio__label {
+  color: var(--primary-color) !important;
+}
+
+/* ========== 复选框组件样式 ========== */
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-checkbox__input.is-checked + .el-checkbox__label {
+  color: var(--primary-color) !important;
+}
+
+/* ========== 选择器组件样式 ========== */
+.el-select-dropdown__item.selected {
+  color: var(--primary-color) !important;
+  font-weight: bold;
+}
+
+/* ========== 分页组件样式 ========== */
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+  background-color: var(--primary-color) !important;
+}
+
+.el-pagination.is-background .el-pager li:hover {
+  color: var(--primary-color) !important;
+}
+
+/* ========== 加载组件样式 ========== */
+.el-loading-spinner .path {
+  stroke: var(--primary-color) !important;
+}
+
+/* ========== 通知组件样式 ========== */
+.el-notification--success .el-notification__icon {
+  color: var(--el-color-success) !important;
+}
+
+/* ========== 消息提示样式 ========== */
+.el-message--success .el-message__icon {
+  color: var(--el-color-success) !important;
+}
+
+/* ========== 对话框组件样式 ========== */
+.el-dialog__header {
+  border-bottom: 2px solid var(--primary-bg);
+}
+
+/* ========== 卡片组件样式 ========== */
+.el-card {
+  border-color: var(--border-light);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* ========== 表格组件样式 ========== */
+.el-table thead {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.el-table__row:hover > td {
+  background-color: var(--primary-bg) !important;
+}
+
+/* ========== 步骤条组件样式 ========== */
+.el-step__head.is-process {
+  color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-step__title.is-process {
+  color: var(--primary-color) !important;
+}
+
+/* ========== 滑块组件样式 ========== */
+.el-slider__bar {
+  background-color: var(--primary-color) !important;
+}
+
+.el-slider__button {
+  border-color: var(--primary-color) !important;
+}
+
+/* ========== 时间选择器样式 ========== */
+.el-picker-panel__icon-btn:hover {
+  color: var(--primary-color) !important;
+}
+
+.el-date-table td.selected .el-date-table-cell__text {
+  background-color: var(--primary-color) !important;
+}
+
+.el-date-table td.today .el-date-table-cell__text {
+  color: var(--primary-color) !important;
+}

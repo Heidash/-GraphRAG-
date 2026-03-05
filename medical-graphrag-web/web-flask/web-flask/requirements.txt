@@ -1,0 +1,12 @@
+faiss-cpu
+flask-cors
+neo4j
+openai
+opencv-python
+pdfplumber
+pip
+PyJWT
+python-docx
+requests
+setuptools
+wheel
